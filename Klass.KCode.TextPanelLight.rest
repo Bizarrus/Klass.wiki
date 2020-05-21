@@ -2,6 +2,8 @@
 Klass.KCode.TextPanelLight
 ##################
 
+|KCode|
+
     **WARNING:** The parser is currently under development!
 
 *********
@@ -100,3 +102,6 @@ panel.SetContent(<content>);
 /* Add the TextPanelLight to your UI */
 this.Output.Children.Add(panel);
 ```
+
+.. |KCode| image:: https://raw.githubusercontent.com/Bizarrus/Klass/master/Screenshots/KCode.png
+   :align: middle
