@@ -1,10 +1,9 @@
 ##################
 Klass.KCode.TextPanelLight
 ##################
+    **WARNING:** The parser is currently under development!
 
 |KCode|
-
-    **WARNING:** The parser is currently under development!
 
 *********
 API
